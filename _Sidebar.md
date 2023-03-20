@@ -1,3 +1,6 @@
+## Home
+- [Home](https://github.com/kdt-final-3/salarying-be/wiki)
+
 ## 기술 적용 아카이브
 
 - [Https 적용하기](https://github.com/kdt-final-3/salarying-be/wiki/Https-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
