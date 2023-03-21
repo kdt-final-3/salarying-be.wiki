@@ -7,7 +7,7 @@
 - 언어 : Java
 - 프레임 워크 : Spring Boot
 - 서버 : AWS EC2 ubuntu 20.04
-- DB : MySQL 8.28
+- DB : MySQL, Redis
 - CI / CD : github action & S3 & codedeploy
 - 협업 : git, github, slack
 
