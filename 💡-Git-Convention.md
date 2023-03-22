@@ -1,9 +1,3 @@
-<aside>
-<h1>💡 팀 컨벤션</h1>
-</aside>
-<br>
-
-
 ## Git Branch Convention
 ###    1. 각자 **로컬 브랜치**에서 하는 개발은 **Test Branch**에서 진행(GitFlow 전략에서의 Feature 브랜치 역할)
 ###    2. 개발된 기능이 정상적으로 **작동이 되는 지 확인 후 Remote의 Test 브랜치**에 Merge
