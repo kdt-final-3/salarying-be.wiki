@@ -59,7 +59,7 @@ type: title - #IssueNum
 - 내용은 문장형으로 작성
 - merge, revert commit은 미리 작성된 내용을 건드리지 말 것
 
-- {type}의 종류
+- type 종류
     - feat: 새로운 기능 추가
     - fix: 버그 수
     - docs: 문서 수
