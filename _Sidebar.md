@@ -1,5 +1,9 @@
-## Home
-- [Home](https://github.com/kdt-final-3/salarying-be/wiki)
+## Table of Contents
+
+1. [About Project JOBKOK](https://github.com/kdt-final-3/salarying-be/wiki)
+2. [Getting Started with Infrastructure]
+3. [Technology Used]
+4. [Project Summary]
 
 ## 기술 적용 아카이브
 
