@@ -1,4 +1,4 @@
-## Getting Started with Intrastructure
+## Main
 
 ## Table of Contents
 1. [AWS EC2 Ubuntu Server](#AWS-EC2-Ubuntu-Server)
