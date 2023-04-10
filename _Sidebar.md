@@ -2,7 +2,7 @@
 
 1. [About Project JOBKOK](https://github.com/kdt-final-3/salarying-be/wiki)
 2. [Getting Started with Infrastructure]
-3. [Technology Used]
+3. [Used Technology]
 4. [Project Summary]
 
 ## 기술 적용 아카이브
