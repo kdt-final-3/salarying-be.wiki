@@ -23,6 +23,8 @@
 ## Https Redirect
 * **Ngnix & Let's Encrypt 활용방식**
     * 이전 프로젝트 진행 시, 사용
+      * [Ngnix 설치참조](https://t-okk.tistory.com/154)
+      * [Let's Encrypt 인증서발급 참조](https://nginxstore.com/blog/nginx/lets-encrypt-인증서로-nginx-ssl-설정하기/)
     * SSL 발급과정에서 제대로 발급 및 적용이 안되는 이슈발생
     * 이에 다른 방식으로 Https Redirect 적용
 
