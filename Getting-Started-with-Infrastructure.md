@@ -24,7 +24,7 @@
 * **AWS RDS**
     - RDBMS : MYSQL 구축 (요청버젼인 8.0.29)
     - [RDS 생성 후 EC2와 연동](https://bcp0109.tistory.com/357)
-    - 구축 1주일만에 Free tier 소진이슈 발생 : 보안수준이 낮은 ID/PW 와 관련이 있을것으로 추축
+    - 구축 1주일만에 Free tier 소진이슈 발생 : 보안수준이 낮은 ID/PW 와 관련이 있을것으로 추측
 
 * **NAS Docker**
     - 가정에서 운영중인 NAS 서버에 Docker를 활용하여 MYSQL 구축
