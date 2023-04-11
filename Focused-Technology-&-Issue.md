@@ -12,7 +12,13 @@
 
 
 ## CORS
-
+- (@CrossOrigin)Annotation 방식 & SecurityFilter 방식 모두준비
+  - WebConfig : Annotation 방식 환경설정
+  - SecurityConfig.CorsConfigurationSource : SecurityFilter 방식 환경설정
+  - 세부적인 보안설정에 어려움이 있어 모든 Origin 요청 & 주요 메소드에 대해 모두 허용으로 설정
+- 메인으로 필터방식 사용, 이슈발생시 Annotation 방식으로 우회계획
+- Front 테스트 시 Filter방식에서 별다른 이슈발생X
+- [해결방식 참조 프로젝트 : CardMonkey](https://github.com/card-monkey/card-monkey-BE)
 
 ## JWT Token
 
