@@ -6,6 +6,7 @@
 3. [GitHub Action CI/CD](#GitHub-Action-CI/CD)
 
 ## AWS EC2 Ubuntu Server
+
 * **Server Spec**
     - t2.micro ( 1GB RAM / 30GB 저장소 )
     - Linux ( Ubuntu 20.04 LTS )
