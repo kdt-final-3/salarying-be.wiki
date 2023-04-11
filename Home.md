@@ -20,11 +20,17 @@
 
 ## Goals and Objectives
 
-- 기업이 지원서 템플릿을 만들고 사용.
-- 지원자가 지원서를 통해 기업에 지원.
-- 지원자에게 채용 공고, 합불 알림 발송.
-- 채용 공고가 끝난 후에도 인재풀에 인재 보관 가능.
+- **요청기능**
+  - 기업이 지원서 템플릿을 만들고 사용.
+  - 지원자가 지원서를 통해 기업에 지원.
+  - 지원자에게 채용 공고, 합불 알림 발송.
+  - 채용 공고가 끝난 후에도 인재풀에 인재 보관 가능.
 
+- **API 목록산출**
+  - [Simple API DOCS](https://docs.google.com/spreadsheets/d/1bQmEIEEY6QkMxXKMvgl50iCiyAKU47LiidhcrUaMzME/edit#gid=1048947792)
+
+- **API 명세서**
+  - [Postman API DOCS](https://documenter.getpostman.com/view/24197090/2s93K1qzkt#d224eff4-84e7-424d-9f66-3b56547205ec)
 
 ## GitHub Convention
 
