@@ -17,7 +17,7 @@
     - ALB(AWS LoadBanlancer) 사용을 위해 Elastic IP 적용
 
 * **구축과정**
-    - [SSH를 활용한 서버연결 구축](https://jy-tblog.tistory.com/32)
+    - [SSH를 활용한 서버연결 구축 : MacOS iTerm 기준](https://jy-tblog.tistory.com/32)
     - SpringBoot Service 구축을 위해 openjdk 11.0.18 설치
 
 ## MYSQL Database
