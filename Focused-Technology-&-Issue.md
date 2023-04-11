@@ -9,6 +9,7 @@
 5. [Https Redirect](#Https-Redirect)
 6. [Custom Exception](#Custom-Exception)
 
+
 ## Redis
 
 
@@ -20,6 +21,7 @@
 - 메인으로 필터방식 사용, 이슈발생시 Annotation 방식으로 우회계획
 - Front 테스트 시 Filter방식에서 별다른 이슈발생X
 - [해결방식 참조 프로젝트 : CardMonkey](https://github.com/card-monkey/card-monkey-BE)
+
 
 ## JWT Token
 * **발급과정 : JwtManager/generate*Token**
@@ -55,6 +57,7 @@
         * Error 위치가 JwtFilter 부분으로 출력
         * 오류라기보다는 Filter 구조상 발생되는 문제로 추측
 
+
 ## Mail Sender
 
 
@@ -79,3 +82,6 @@
         * 로드밸런서와 호스팅영역 연결
     * [AWS Https Redirect 참조자료](https://tre2man.tistory.com/266)
     * [Ubuntu Iptables 참조자료](https://velog.io/@hojin9622/Ubuntu-80번-포트에서-다른-포트로-redirect)
+
+
+## Custom Exception
