@@ -7,6 +7,7 @@
 3. [JWT Token](#JWT-Token)
 4. [Mail Sender](#Mail-Sender)
 5. [Https Redirect](#Https-Redirect)
+6. [Custom Exception](#Custom-Exception)
 
 ## Redis
 
