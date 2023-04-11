@@ -21,12 +21,12 @@
 
 
 ## Https Redirect
-* Ngnix & Let's Encrypt 활용방식
+* **Ngnix & Let's Encrypt 활용방식**
     * 이전 프로젝트 진행 시, 사용
     * SSL 발급과정에서 제대로 발급 및 적용이 안되는 이슈발생
     * 이에 다른 방식으로 Https Redirect 적용
 
-* ALB 및 ACM 활용방식
+* **ALB 및 ACM 활용방식**
     * 구매한 Domain을 ACM(AWS Certificate Manager)을 통해 SSL 인증서 발급
     * ALB 활용을 위한 준비과정
         * 호스팅영역 생성
