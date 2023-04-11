@@ -1,5 +1,8 @@
 ## Main
 
+본 페이지는, 프로젝트 시작 1주일간의 진행내용을 담고 있으며
+기획 및 설계 기간이였기에, dlㄴ프라 구성 위주로 진행되었습니다
+
 ## Table of Contents
 1. [AWS EC2 Ubuntu Server](#AWS-EC2-Ubuntu-Server)
 2. [MYSQL Database](#MYSQL-Database)
