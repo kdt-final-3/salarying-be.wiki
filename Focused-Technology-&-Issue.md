@@ -6,6 +6,7 @@
 2. [CORS](#CORS)
 3. [JWT Token](#JWT-Token)
 4. [Mail Sender](#Mail-Sender)
+5. [Https Redirect](#Https-Redirect)
 
 ## Redis
 
@@ -17,3 +18,24 @@
 
 
 ## Mail Sender
+
+
+## Https Redirect
+* Ngnix & Let's Encrypt 활용방식
+    * 이전 프로젝트 진행 시, 사용
+    * SSL 발급과정에서 제대로 발급 및 적용이 안되는 이슈발생
+    * 이에 다른 방식으로 Https Redirect 적용
+
+* ALB 및 ACM 활용방식
+    * 구매한 Domain을 ACM(AWS Certificate Manager)을 통해 SSL 인증서 발급
+    * ALB 활용을 위한 준비과정
+        * 호스팅영역 생성
+        * SSL 인증서 레코드 등록
+        * Application타입 로드밸런서 생성
+        * HTTP & HTTPS 접속시 로드밸런서 액션 지정
+        * 로드밸런서와 연결할 Target 그룹생성 (HTTP 프로토콜 방식으로 EC2에 접근하도록 설정)
+        * EC2에 iptables를 활용하여 80포트 접근을 8080포트로 Redirect 설정
+        * Target 그룹 Health Check로 연결상태 확인
+        * 로드밸런서와 호스팅영역 연결
+    * [AWS Https Redirect 참조자료](https://tre2man.tistory.com/266)
+    * [Ubuntu Iptables 참조자료](https://velog.io/@hojin9622/Ubuntu-80번-포트에서-다른-포트로-redirect)
